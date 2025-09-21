@@ -1,4 +1,6 @@
-import GameService from "@/lib/services/gameService";
+
+import Image from "next/image";
+import GameService from "@/lib/services/GameService";
 
 const gameService = new GameService();
 
@@ -15,7 +17,14 @@ export default async function GameDetail({ params }) {
 
     return (
         <div style={{ maxWidth: 600, margin: '2rem auto', background: '#fff', borderRadius: 8, boxShadow: '0 2px 8px #0001', padding: 24 }}>
-            <img src={game.thumbnail} alt={game.title} style={{ width: '100%', borderRadius: 8 }} />
+            <Image
+                src={game.thumbnail}
+                alt={game.title}
+                width={600}
+                height={340}
+                style={{ width: '100%', height: 'auto', borderRadius: 8 }}
+                priority
+            />
             <h1>{game.title}</h1>
             <p><strong>Description:</strong> {game.shortDescription}</p>
             <p><strong>Genre:</strong> {game.genre}</p>
