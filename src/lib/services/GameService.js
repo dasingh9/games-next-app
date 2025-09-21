@@ -1,5 +1,5 @@
-import { GameDao } from '../dao/gameDao.js';
-import { GameValidator } from '../validators/gameValidator.js';
+import { GameDao } from '../dao/GameDao.js';
+import { GameValidator } from '../validators/GameValidator.js';
 import { RecordNotFoundError } from '../errors/api-error.js';
 
 export default class GameService {

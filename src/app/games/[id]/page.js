@@ -1,4 +1,4 @@
-import GameService from "@/lib/services/gameService";
+import GameService from "@/lib/services/GameService";
 
 const gameService = new GameService();
 

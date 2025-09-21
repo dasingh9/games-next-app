@@ -1,5 +1,5 @@
-import GameService from "../../../../lib/services/gameService";
-import { ResponseBuilder } from "../../../../lib/responseBuilder";
+import GameService from "../../../../lib/services/GameService";
+import { ResponseBuilder } from "../../../../lib/ResponseBuilder";
 import { RecordNotFoundError, ValidationError } from "../../../../lib/errors/api-error";
 
 const gameService = new GameService();
