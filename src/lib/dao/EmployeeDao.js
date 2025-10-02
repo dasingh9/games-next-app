@@ -1,4 +1,4 @@
-import db from '../db/mysql2Connect';
+import db from '../db/mysql2Connect.js';
 
 export default class EmployeeDao {
     async create(data) {
